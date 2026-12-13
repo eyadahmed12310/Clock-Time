@@ -2,7 +2,7 @@
 
 An interactive ASCII koi pond clock and ambient screensaver built with vanilla JavaScript and HTML5 Canvas. Features a live mosaic-grid clock, interactive koi fish, multiple water themes, and built-in background lo-fi music.
 
-**Live Demo:** [clock-time-one.vercel.app](https://vercel.app)
+**Live Demo:** [clock-time-one.vercel.app](https://clock-time-one.vercel.app/)
 
 ---
 
@@ -43,5 +43,5 @@ Customize the display directly through the URL (great for wallpapers or stream s
 
 ## Credits
 
-* **Modified & Customized by:** [Brohack (`eyadahmed12310`)](https://github.com) — Added the live clock, background music toggle, and Vercel deployment.
+* **Modified & Customized by:** [Brohack (`eyadahmed12310`)](https://github.com/eyadahmed12310) — Added the live clock, background music toggle, and Vercel deployment.
 * **Original Simulation:** Based on **ASCII Koi** (MIT License).
