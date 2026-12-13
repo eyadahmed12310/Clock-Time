@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en" data-theme="pond"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clock Time</title>
+<meta name="description" content="A living ASCII koi pond for your new tab. Click: a cat paw scoops the water. Right-click: feed the koi. Pond, black and light water.">
+<meta property="og:title" content="Clock Time">
+<meta property="og:description" content="A koi pond drawn in text characters. Click: a cat paw scoops. Right-click: feed the koi.">
+<meta property="og:image" content="images/poster.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e2a32">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="fonts/noto-serif-display-700.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="css/pond.css">
+</head>
+<body>
+<canvas id="pond" aria-hidden="true"></canvas>
+<div class="intro">
+  <div class="intro-box" id="intro-box">
+    <h1 class="sr" id="sr-title">Clock Time</h1>
+    <canvas class="wordmark" id="wordmark" aria-hidden="true"></canvas>
+    <canvas class="wordmark-tag" id="wordmark-tag" aria-hidden="true"></canvas>
+    <p class="intro-line" id="intro-date"></p>
+  </div>
+</div>
+<canvas id="snap" aria-hidden="true"></canvas>
+<div class="ui" id="ui">
+  <div class="themes" role="radiogroup" aria-label="Water">
+    <button type="button" role="radio" data-theme-pick="pond">pond</button>
+    <button type="button" role="radio" data-theme-pick="black">black</button>
+    <button type="button" role="radio" data-theme-pick="light">light</button>
+  </div>
+  <p class="hint"><span class="mouse"><b>click</b> cat paw</span><span class="mouse"><b>right-click</b> feed</span><span class="touch"><b>tap</b> cat paw</span><span class="touch"><b>hold</b> feed</span><span class="desk"><b>1 2 3</b> water</span><span class="desk"><b>space</b> pause</span><span class="desk"><b>F</b> fullscreen</span><span class="desk"><b>M</b> music</span><span id="pause-state" aria-live="polite"></span></p>
+  <div class="touch-actions" aria-label="Clock controls">
+    <button type="button" id="pause" class="touch-action" aria-label="Pause animation" aria-pressed="false" title="Pause (Space)">pause</button>
+    <button type="button" id="feed" class="touch-action" aria-label="Feed the koi" title="Feed koi">feed</button>
+    <button type="button" id="music" class="touch-action" aria-label="Play music" aria-pressed="false" title="Music (M)">music</button>
+    <button type="button" id="fullscreen" class="touch-action fullscreen" aria-label="Enter fullscreen" title="Fullscreen (F)">fullscreen</button>
+  </div>
+</div>
+<script src="js/pond.js"></script>
+<script src="js/app.js"></script>
+
+
+</body></html>
