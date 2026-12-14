@@ -44,4 +44,4 @@ Customize the display directly through the URL (great for wallpapers or stream s
 ## Credits
 
 * **Modified & Customized by:** [Brohack (`eyadahmed12310`)](https://github.com/eyadahmed12310) — Added the live clock, background music toggle, and Vercel deployment.
-* **Original Simulation:** Based on **ASCII Koi** (MIT License).
+* **Original Simulation:** Based on **[ pursurer Who IS The Creator](https://github.com/pursurer/ascii-koi)** (MIT License).
